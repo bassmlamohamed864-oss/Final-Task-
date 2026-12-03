@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+body{
+background-color: rgb(238, 213, 202);
+margin:30px;
+}
+h1{
+color: #e7290c;
+font-size: 250%;
+margin:30px;
+}
+h2{
+color: #333103;
+font-size: 40px;
+font-style: italic;
+margin:30px;
+}
+h3{
+color: #a12b18;
+font-size: 35px;
+text-align: center;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+margin:30px;
+}
+li{
+color: #411036;
+font-size:40px ;
+font-style: italic;
+font-family: 'Times New Roman', Times, serif;
+font-weight: 700;
+margin:30px;
+}
+a{
+color: #505223;
+font-size:50px ;
+font-style: italic;
+font-weight: 300;
+text-align: justify;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+margin:30px;
+}
+th{
+background-color: rgb(209, 222, 197);
+font-size:50px ;
+color: #631d48;
+font-style: italic;
+margin:30px;
+}
+td{
+background-color: #cdccb5;   
+font-size: 50px; 
+color: #912361;
+font-weight: 400;
+margin:30px;
+
+}
+marquee{
+    font-size:60px ;
+    color: #2a1855;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-weight: 500;
+    margin:30px;
+}
+form{
+  font-size:40px ;
+    color: #642175;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-weight: 700; 
+     margin:30px;
+}
+    
+   h2{
+   margin:30px;
+   box-shadow:0 2px 5px rgb(75, 140, 180) ;
+   margin:30px;
+   }
+h4{
+    font-size:50px ;
+color: #3925aa;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 900;
+    margin:30px;
+}
+#score{
+    font-size:35px ;
+height: 50px;
+  width: 300px;  
+    text-align: center;
+    margin:30px;
+
+}
+#result{
+    font-size:35px ;
+    font-weight: bold;
+    color: #aa6c25;
+    margin:30px;
+}
+button{
+font-size: 25px;
+padding: 15px 30px ;
+background-color: purple;
+color: aliceblue;
+border: 30px solid pink ;
+border-radius: 15px;
+font-weight: bold;
+margin:30px;
+}
+ul{
+    display: flex;
+justify-content: center;
+gap: 20px;
+list-style: none;
+background-color: #8cc7ec80;
+padding: 20px;
+}
+ol{
+    display: flex;
+justify-content: center;
+list-style: none;
+padding: 20px;
+gap: 20px;
+}
+.images{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.images img{
+    width: 250px;
+    height: 200px;
+border:4px solid darkcyan ;
+border-radius: 30px;
+padding: 15px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+object-fit: cover;
+}
+    </style>
+</head>
+<body>
+<script>
+    function SayHello() {
+    alert("اهلا و سهلا في صافحه النتائج!");    
+    }
+
+ function checkGrade() {
+let degree=
+ Number(document.getElementById("score").value);
+    if(degree>= 50){
+    document.getElementById("result").innerText= " النتيجه: مبروج، ناجح!";
+}else{
+ document.getElementById("result").innerText="النتيجه: راسب، للاسف!";
+}
+}
+
+    </script>
+<marquee direction="right">
+مرحبا بكم في موقعي التعليمي
+</marquee>
+<form>
+الاسم<input type="text"><br>
+كلمه المرور<input type="bassword"><br>
+<input type="submit"value="ارسال">
+</form> 
+<hr>  
+<h1>
+    <p>الاسم / بسمله محمد  سيد عبد المطلب
+<br>
+  <br>الرقم الجامعي / 2503661
+</p>
+</h1> 
+<hr>
+    <center>
+    <h1>مواضيع تتعلق بأساسيات وتقنيات الويب
+</h1>
+</center>
+<br>
+<br>
+<h2>المقدمه
+<br>
+    <br>يعد الانترنت المركز الاساسي للعالم الرقمي الحديث وتتطلب صناعه صفحات الويب تكاملا بين بنيتها الهيكليه ، مظهرها الجمالي وقدرتها علي التفاعل مع المستخدمين ، وصولا الى كيفيه نشرها واتاحتها للجميع عبر خواتم عالميه.و
+<h4>
+<br>
+css / اولا
+<br>
+ JavaScript / ثانيا
+</h4>
+<h3>هي لغه مسؤوله عن المظهر الخارجي للموقع . فبينما تقوم لغه لتبث الحياه و الجمال في هذا الهيكل و التحكم في تغير اللون و الخطCss
+    <br><br>
+    JavaScript:هي لغة برمجة تُستخدم لإضافة التفاعل والحركة إلى صفحات ومواقع الويب، وتجعل الموقع أكثر حيوية وتفاعلاً مع المستخدم، مثل إظهار الرسائل، والتحقق من البيانات، والاستجابة عند الضغط على الأزرار.
+</h3>
+
+
+
+<center>
+    <div class="images">
+<img src="js.png.jpg" alt="لغه البرمجه js" width="500">
+<img src="لغه برمجه.png.png" alt="صوره معبره عن لغات البرمجه" width="500">
+</div>
+</center>
+<table border="1" width="90%"
+cellpadding="19" cellspacing="9">
+<tr>
+<th>خاصيه CSS</th>
+<th>وظيفتها</th>
+<th>مثال علي الاستخدام</th>
+</tr>
+<tr>
+<td>Color</td>
+<td>تغير لون النص</td>
+<td>جعل العنوان بالون الازرق</td>
+</tr>
+<tr>
+<td>Background-Color</td>
+<td>تغير لون الخلفيه</td>
+<td>جعل خلفيه الصفحه بيضاء</td>
+</tr>
+<tr>
+<td>font-size</td>
+<td>تحديد حجم الخط</td>
+<td>تكبير حجم العناوين</td>
+</tr>
+<tr>
+<td>Text-align</td>
+<td>تحديد محاذاة النص</td>
+<td>توسيط الكلام</td>
+</tr>
+<tr>
+<td>border</td>
+<td>اضافه اطار للعناوين</td>
+<td>وضع اطار حول الصولره</td>
+</tr>
+</table> 
+<h1>المراجع</h1>
+<ul style="font-size: 30px;">
+<li>أكاديمية حسوب</li>
+<li>الدليل التعليمي  :MDN Web Docs( شبكة مطوري موزيال )</li>
+<li>مدونة ديموفنف</li>
+<li>موقع مستقل (مدونة مستقل)</li>
+</ul>
+<h1>العنوان:اهم مميزات CSS</h1>
+<ol style="font-size: 29px;">
+<li>تغير الوان النص</li>
+<li>اضافه خلفيات جذابه</li>
+<li>التحكم في احجام الخطوط</li>
+<li>تنسيق الصور</li>
+<li>اضافه اطارات وحدود</li>
+<li>تحسين شكل صفحات الويب</li>
+</ol>
+<h1>روابط مفيده</h1>
+<h3>
+<a href="https://academy.hsoub.com/programming/html/page/2/">اذهب الي Google</a> </h3>
+<br>
+<h3>
+<a href="https://academy.hsoub.com/learn/front-end-web-development/">اذهب الي Google</a></h3>
+
+
+
+
+<hr>
+<h3>
+    التحقق من نتيجه الطالب
+</h3>
+<!..زر رساله الترحيب..>
+<button onclick ="SayHello()">اضغط للترحيب
+</button>
+<br>
+<br>
+<input type="number"id="score"placeholder="(100من)ادخل الدرجه">
+<button onclick="checkGrade()">اعرف النتيجه</button>
+<p id="result">النتيجه:</p>
+
+
+</body>
+</html>
